@@ -1,0 +1,38 @@
+body{
+    background:#111;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    
+}
+.box{
+    width:200px;
+    height:200px;
+    background:#59c10f;
+    border-radius:20px;
+   animation: spin 4s linear infinite;
+}
+@keyframes spin {
+    0%{
+        transform: rotate(0deg)scale(1);
+        background-color: #59c10f;
+    }
+    25%{
+        transform: rotate(360deg)scale(1.2);
+        background-color: #1e90ff;
+    }
+    50%{
+        transform: rotate(720deg) scale(0.9);
+        background-color: #ff4757;
+    }
+    75%{
+        transform: rotate(1080deg) scale(1.15);
+        background-color: #f1c40f;
+    }
+    100%{
+        transform: rotate(1440deg) scale(1);
+        background-color: #59c10f;
+    }
+
+}
